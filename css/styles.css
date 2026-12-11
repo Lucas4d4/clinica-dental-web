@@ -1,0 +1,664 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size:62.5%;
+}
+
+h1, h2, h3, h4, h5, a{
+  font-family: "Sora", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+h1, h2 , h3, h4, h5{
+    font-weight: 600;
+}
+
+p, span, label, button, input[type="text"], input[type="submit"], textarea{
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.bg-primary{
+    background-color: #0E5C56;
+}
+
+.bg-secondary{
+    background-color: #2E9E8F;
+}
+
+.bg-color-attention{
+    background-color: #F2B134;
+}
+
+.bg-color-cards{
+    background-color: #dbf8f8;
+}
+
+.bg-color-cards-service{
+    background-color: #e4f1f1;
+}
+
+.txt-color-principal{
+    color:#0E5C56;
+}
+
+.txt-color-secondary{
+    color:#2E9E8F;
+}
+
+.txt-color-alternative{
+    color:#F7FAF9;
+}
+
+.txt-color-general{
+    color: #22303A;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 7rem;
+} 
+
+.content-logo{
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:1rem;
+    font-size: 1.2rem;
+    margin-left:2rem;
+}
+
+.content-title{
+    display: flex;
+    gap:2rem;
+    flex-wrap: wrap;
+}
+
+#content-activation{
+    display: none;
+}
+
+.img-activation{
+    display: none;
+}
+
+#activation{
+    display: none;
+}
+
+.btn-activation{
+    display: none;
+}
+
+.content-nav{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 100%;
+    margin-right: 2rem;
+    font-size: 2rem;
+}
+
+.content-nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap:3rem;
+}
+
+.content-nav ul li a{
+    font-weight: 500;
+    display: inline-block;
+    padding: 1rem 1.4rem;
+    text-decoration: none;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-style: solid;
+    border-bottom-width: 3px;
+    border-bottom-color: #F7FAF9;
+    transition-duration: 0.3s ease all;
+}
+
+.content-nav ul li a:hover{
+    background-color: #F7FAF9;
+    color:#2E9E8F;
+    border-bottom-color: #2E9E8F;
+}
+
+body{
+    display: flex; 
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    background-image: linear-gradient(rgba(255,255, 255, 0.8), rgba(255,255,255,0.8)), 
+    url("../img/fondo-escritorio.png") ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+    gap:4rem;
+    font-size: 1.4rem;
+    padding-bottom: 10rem;
+}
+
+.section-principal{
+    display: flex;
+    width:100%;
+    flex-direction: column;
+    gap:2rem;
+    align-items: flex-start;
+    justify-content: center;
+    background-image: url(../img/fondo-principal.png);
+    background-size: cover;
+    background-attachment:fixed;
+    background-repeat: no-repeat;
+    background-position:center;
+    padding: 4rem 0;
+}
+
+.content-titles-principal{
+    width:50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap:2rem;
+    margin-left: 8rem;
+}
+
+.content-titles-principal{
+    font-size: 2.2rem;
+}
+
+.content-cta{
+    margin-left: 8rem;
+    display: flex;
+    gap:3rem;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.btn-cta{
+    border-style: double;
+    border-width: 4px;
+    border-color: #22303A;
+    border-radius: 4px;
+    text-decoration: none;
+    padding: 0.8rem 1.2rem;
+    font-size: 1.6rem;
+    display: flex;
+    gap:1rem;
+    align-items: center;
+    justify-content: center;
+    transition-duration: 0.3s ease all;
+}
+
+.btn-cta img{
+    width: 14px;
+    height: 14px;
+}
+
+.btn-cta:hover{
+    background-color: #22303A;
+    color:#F2B134;
+    border-color: #F2B134;
+    transform: scale(1.05);
+}
+
+.section-datos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    font-size: 2rem;
+}
+
+
+
+.content-article-datos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    flex-wrap: wrap;
+}
+
+.article-dato, .article-servicio, .article-acerca-de{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.6rem 5rem;
+    border-radius: 6px;
+    font-size: 1.6rem;
+    gap:2rem;
+    text-align: center;
+    box-shadow: 0 4px rgb(145, 144, 144);
+}
+
+.img-beneficios{
+    width: 8rem;
+    height: 8rem;
+}
+
+.article-servicio{
+    width: 26%;
+    padding: 0;
+    border-style: solid;
+    border-color: #2E9E8F;
+    border-width: 1px;
+}
+
+.content-intern-article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    padding: 0 4rem 3rem 4rem;
+}
+
+.img-servicios{
+    width:100%;
+    height: 16rem;
+}
+
+.content-mini-acerca-de{
+    border-radius: 3px;
+    width:80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+
+.content-mini-acerca-de img{
+    height:40rem;
+    width: 50%;
+    border-radius: 3px 0 0 3px;
+}
+
+.content-info-mini-acerca-de{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap:2rem;
+    width: 50%;
+    font-size: 2rem;
+}
+
+.content-info-mini-acerca-de img{
+    width:14px;
+    height: 14px;
+}
+
+
+footer{
+    width:100%;
+    display: flex;
+    padding:4rem 2rem;
+    justify-content: center;
+    align-items: center;
+    gap:3rem;
+    flex-direction: column;
+}
+
+.section-final{
+    display: flex;
+    align-items: flex-start;
+    width:100%;
+    justify-content: space-between;
+    gap:2rem;
+}
+
+.content-footer-logo, .content-footer-sections, .content-footer-sections ul, 
+.content-footer-datos, .content-footer-contacto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap:2rem;
+    font-size: 1.2rem;
+}
+
+.content-footer-sections{
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.content-footer-sections ul{
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 1rem;
+}
+
+.content-footer-datos img{
+    width:16px;
+    height:16px;
+}
+
+.content-logo-redes, .content-footer-datos span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+
+.content-footer-datos span{
+    gap:1rem;
+}
+
+.content-logo-redes a{
+    box-sizing: border-box;
+    transition-duration: 0.3;
+    transition-timing-function: ease-in-out;
+}
+
+.content-logo-redes a:hover{
+    transform: scale(1.05);
+}
+
+.content-logo-redes img{
+    width:50px;
+    height:50px;
+}
+
+/**
+SECCIÓN ACERCA DE 
+**/
+
+.section-historia{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+
+.content-info-historia{
+    display: flex;
+    flex-direction: column;
+    width:70%;
+    padding: 3rem 2rem;
+    border-radius: 3px;
+    gap:2rem;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    box-shadow: 0 6px rgb(204, 203, 203);
+}
+
+.content-info-historia img{
+    border-radius: 6px;
+    width:80%;
+    height: 40%;
+}
+
+.content-info-mision{
+    width:80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.article-acerca-de{
+    width:20%;
+}
+
+.article-team{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap:2rem;
+    width:26%;
+    border-radius: 6px;
+    height:46rem;
+    font-size:1.6rem;
+    border-radius: 3px;
+    box-shadow: 0 2px rgb(204, 203, 203);
+}
+
+.article-team img{
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    width:100%;
+    height:20rem;
+}
+
+
+/* Contenedor principal (<section>) más ancho */
+.elegirnos-contenedor {
+  width: 1100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:2rem;
+}
+
+
+
+@media (max-width:768px){
+    body{
+        overflow-x: hidden;
+    }
+
+    main{
+        background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), 
+        url("../img/fondo-movil.jpg");
+    }    
+
+    #activation{
+        position: fixed;
+        z-index: 9999;
+        display: block;
+        visibility: hidden;
+    }
+
+    .content-activation{
+        background-image: url(../img/hamburguesa.png);
+        background-position: center;
+        background-size: cover;
+        background-color:#dbf8f8;
+        border-style: solid;
+        border-width: 1px;
+        border-color:#22303A;
+        border-radius: 6px;
+        width:40px;
+        height:40px;
+        right:10%;
+        display: block;
+        z-index: 9999;
+        position:sticky;
+        transition-duration: 0.3s;
+        transition-timing-function: ease-in-out;
+    }
+
+    
+
+    .img-activation{
+        display: block;
+    }
+
+
+
+    .content-nav{
+        transform: translateX(100%);
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width:50%;
+        background-color: #dbf8f8;
+        position: fixed;
+        top:0;
+        right: 0;
+        height: 60%;
+        margin: 0;
+        transition-duration: 0.3s;
+        transition-timing-function: ease-in-out;
+        z-index: 9998;
+    }
+
+    .content-nav ul{
+        flex-direction: column;
+    }
+
+    .content-titles-principal{
+        width: 80%;
+        font-size: 1.4rem;
+    }
+
+    .content-titles-principal{
+        margin-left: 2rem;
+    }
+
+    .content-cta{
+        margin-left: 2rem;
+    }
+
+    .content-nav ul{
+        width: 100%;
+    }
+
+    .content-nav ul li{
+        width:100%;
+    }
+
+    .content-nav ul li a{
+        width: 100%;
+        text-align: center;
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+        border-top-style:solid ;
+        border-top-width:3px;
+        border-top-color:#0E5C56;
+        border-bottom-style: solid;
+        border-bottom-width: 3px;
+        border-bottom-color: #0E5C56;
+        transition-duration: 0.3s ease all;
+    }
+
+    .content-nav ul li a:hover{
+        background-color: #0E5C56;
+        color:#F7FAF9 ;
+        border-bottom-color: #2E9E8F;
+    }
+
+    .section-datos{
+        width:90%;
+        text-align: center;
+        font-size: 1.6rem;
+    }
+
+    .content-article-datos{
+        gap:3rem;
+        flex-direction: column;
+    }
+
+    .article-dato{
+        width: 100%;
+    }
+
+    .article-servicio{
+        width: 90%;
+    }
+
+    .content-mini-acerca-de{
+    border-radius: 3px;
+    width:90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+}
+
+.content-mini-acerca-de img{
+    height:40%;
+    width: 100%;
+    border-radius: 3px 0 0 3px;
+}
+
+.content-info-mini-acerca-de{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    width: 100%;
+    padding: 0 2rem;
+    padding-bottom: 2rem;
+    font-size: 1.6rem;
+}
+
+.content-info-mini-acerca-de img{
+    width:14px;
+    height: 14px;
+}
+
+.section-final{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:4rem;
+}
+
+.content-footer-logo, .content-footer-sections, .content-footer-sections ul, 
+.content-footer-datos, .content-footer-contacto{
+    align-items: center;
+    width: 90%;
+}
+
+
+/**
+SECCIÓN ACERCA DE 
+**/
+
+
+.content-info-historia{
+    width:90%;/*1*/
+}
+
+.content-info-mision{
+    flex-direction: column;/*1*/
+}
+
+.article-acerca-de{
+    width:90%;/*1*/
+}
+
+.article-team{
+    width:90%;
+}
+
+.elegirnos-contenedor {
+  width: 90%;/*1*/
+  flex-direction: column;/*1*/
+  gap:3rem;
+}
+
+}
